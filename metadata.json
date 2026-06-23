@@ -1,0 +1,10 @@
+{
+  "name": "Chess Adventure Mode",
+  "description": "A medieval chess game featuring an Adventure Mode with progressive quests, customizable spell systems, realistic lore entries, and voice chess play commands.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
